@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "CRudApplicationWithMysql.Controllers.CrudApplicationController",
+    "Method": "Addinformation",
+    "RelativePath": "api/CrudApplication",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CRudApplicationWithMysql.CommonLayer.Model.AddinformationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

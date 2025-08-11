@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Queries>
+	<Addinformation>
+		<![CDATA[
+			INSERT INTO crudapplication(UserId, UserName, EmailId, MobileNumber, salary, Gender) Values (@UserId, @UserName, @EmailId, @MobileNumber, @salary, @Gender)
+		]]>
+	</Addinformation>
+</Queries>

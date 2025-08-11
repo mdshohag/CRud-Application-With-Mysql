@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\servicelayer\\crudapplicationsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\servicelayer\\crudapplicationsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\controllers\\crudapplicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\controllers\\crudapplicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\commonlayer\\model\\addinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\commonlayer\\model\\addinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\command utility\\sqlqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\command utility\\sqlqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\repositorylayer\\crudapplicationrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\repositorylayer\\crudapplicationrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\crudapplicationwithmysql.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\crudapplicationwithmysql.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\sqlqueries.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\sqlqueries.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\repositorylayer\\icrudapplicationrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\repositorylayer\\icrudapplicationrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\servicelayer\\icrudapplicationsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\servicelayer\\icrudapplicationsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|c:\\users\\mia.shohag\\source\\repos\\crudapplicationwithmysql\\crudapplicationwithmysql\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67B7EA94-D21D-4E2C-8E5C-CBDEF2F62B88}|CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj|solutionrelative:crudapplicationwithmysql\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\appsettings.json",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\appsettings.json",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\appsettings.json",
+              "RelativeToolTip": "CRudApplicationWithMysql\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T06:41:54.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Addinformation.cs",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\CommonLayer\\Model\\Addinformation.cs",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\CommonLayer\\Model\\Addinformation.cs",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\CommonLayer\\Model\\Addinformation.cs",
+              "RelativeToolTip": "CRudApplicationWithMysql\\CommonLayer\\Model\\Addinformation.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T05:30:34.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CrudApplicationController.cs",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Controllers\\CrudApplicationController.cs",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\Controllers\\CrudApplicationController.cs",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Controllers\\CrudApplicationController.cs",
+              "RelativeToolTip": "CRudApplicationWithMysql\\Controllers\\CrudApplicationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T05:08:56.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Startup.cs",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\Startup.cs",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Startup.cs",
+              "RelativeToolTip": "CRudApplicationWithMysql\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:49:54.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrudApplicationSL.cs",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\ServiceLayer\\CrudApplicationSL.cs",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\ServiceLayer\\CrudApplicationSL.cs",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\ServiceLayer\\CrudApplicationSL.cs",
+              "RelativeToolTip": "CRudApplicationWithMysql\\ServiceLayer\\CrudApplicationSL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T05:12:20.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CrudApplicationRL.cs",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\RepositoryLayer\\CrudApplicationRL.cs",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\RepositoryLayer\\CrudApplicationRL.cs",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\RepositoryLayer\\CrudApplicationRL.cs",
+              "RelativeToolTip": "CRudApplicationWithMysql\\RepositoryLayer\\CrudApplicationRL.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCQAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T05:17:31.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CRudApplicationWithMysql.csproj",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj",
+              "RelativeToolTip": "CRudApplicationWithMysql\\CRudApplicationWithMysql.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-08T10:41:07.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SqlQueries.xml",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\SqlQueries.xml",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\SqlQueries.xml",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\SqlQueries.xml",
+              "RelativeToolTip": "CRudApplicationWithMysql\\SqlQueries.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-08-08T10:44:10.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Program.cs",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\Program.cs",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Program.cs",
+              "RelativeToolTip": "CRudApplicationWithMysql\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:43:26.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SqlQueries.cs",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Command Utility\\SqlQueries.cs",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\Command Utility\\SqlQueries.cs",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Command Utility\\SqlQueries.cs",
+              "RelativeToolTip": "CRudApplicationWithMysql\\Command Utility\\SqlQueries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T10:42:11.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CRudApplicationWithMysql\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T10:39:03.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICRudApplicationSL.cs",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\ServiceLayer\\ICRudApplicationSL.cs",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\ServiceLayer\\ICRudApplicationSL.cs",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\ServiceLayer\\ICRudApplicationSL.cs",
+              "RelativeToolTip": "CRudApplicationWithMysql\\ServiceLayer\\ICRudApplicationSL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:39:57.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICrudApplicationRL.cs",
+              "DocumentMoniker": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\RepositoryLayer\\ICrudApplicationRL.cs",
+              "RelativeDocumentMoniker": "CRudApplicationWithMysql\\RepositoryLayer\\ICrudApplicationRL.cs",
+              "ToolTip": "C:\\Users\\mia.shohag\\source\\repos\\CRudApplicationWithMysql\\CRudApplicationWithMysql\\RepositoryLayer\\ICrudApplicationRL.cs",
+              "RelativeToolTip": "CRudApplicationWithMysql\\RepositoryLayer\\ICrudApplicationRL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T05:15:32.592Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
